@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "LilitaOne";
+  src: url("/egypt-match/fonts/LilitaOne-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "LuckiestGuy";
+  src: url("/egypt-match/fonts/LuckiestGuy-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-editorial: "Playfair Display", "Plus Jakarta Sans", Georgia, serif;
+  --font-game: "LilitaOne", "LuckiestGuy", "Plus Jakarta Sans", sans-serif;
+  --font-display-game: "LuckiestGuy", "LilitaOne", "Plus Jakarta Sans", sans-serif;
+  --font-condensed: "Barlow Condensed", "Plus Jakarta Sans", sans-serif;
+  --font-brush: "Permanent Marker", cursive, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100vh;
+    overflow: hidden;
+    background-color: #0b0e14;
+    color: #e6edf3;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Subtle dark scrollbars for internal workspace panels */
+.studio-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.studio-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: #252f3f;
+  border-radius: 3px;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb:hover {
+  background: #364359;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+
+@keyframes slowZoom {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.08); }
+}
+
+@keyframes slotReelStopBounce {
+  0% { transform: translateY(-8%); }
+  55% { transform: translateY(3.5%); }
+  80% { transform: translateY(-1.2%); }
+  100% { transform: translateY(0%); }
+}
+
+@keyframes slotWinPulse {
+  0%, 100% { opacity: 0.72; box-shadow: 0 0 18px rgba(255, 214, 10, 0.75), inset 0 0 18px rgba(0, 214, 50, 0.45); }
+  50% { opacity: 1; box-shadow: 0 0 36px rgba(255, 214, 10, 1), inset 0 0 28px rgba(0, 214, 50, 0.8); }
+}
+
+@keyframes slotButtonGlow {
+  0%, 100% { filter: drop-shadow(0 0 8px rgba(255, 214, 10, 0.35)); }
+  50% { filter: drop-shadow(0 0 18px rgba(255, 214, 10, 0.8)); }
+}
+
+@keyframes marqueeBulbTwinkle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.84); }
+}
+
+@keyframes lampPulseGlow {
+  0%, 100% { opacity: 0.9; filter: drop-shadow(0 0 10px rgba(239, 68, 68, 0.9)); }
+  50% { opacity: 1; filter: drop-shadow(0 0 22px rgba(255, 214, 10, 0.95)); }
+}
+
+@keyframes waveBarBounce {
+  0%, 100% { transform: scaleY(0.38); }
+  50% { transform: scaleY(1); }
+}
+
+@keyframes needsReplyBlink {
+  0%, 100% { opacity: 1; box-shadow: 0 0 12px rgba(251, 191, 36, 0.75); }
+  50% { opacity: 0.65; box-shadow: 0 0 4px rgba(251, 191, 36, 0.25); }
+}
+
+@keyframes radarSweep {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
