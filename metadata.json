@@ -1,0 +1,8 @@
+{
+  "name": "MODESTY MATCH",
+  "description": "Interactive creator portrait matching game featuring large 3:4 photo cards, audio voice reactions on flip, a 60-second Taggbox video reward popup, and direct creator tipping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
